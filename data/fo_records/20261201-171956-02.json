@@ -1,0 +1,28 @@
+{
+  "id": "20261201-171956-02",
+  "source": "EU Funding & Tenders Portal calls for proposals",
+  "display_title": "HORIZON-CL5-2027-06-D6-11 Enhancing Resilience and Accuracy in Positioning, Navigation, and Timing (PNT) Systems and e-conspicuity solutions – Horizon Europe",
+  "organization_or_parent_framework": "European Commission",
+  "programme": "Horizon Europe",
+  "call_title": "MOBILITY (HORIZON-CL5-2027-06)",
+  "call_module_title": "HORIZON-CL5-2027-06-D6-11 Enhancing Resilience and Accuracy in Positioning, Navigation, and Timing (PNT) Systems and e-conspicuity solutions",
+  "call_year": 2027,
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-11",
+  "executive_summary": "Horizon Europe Cluster 5 Innovation Action funding alternative and resilient positioning, navigation and timing (PNT) solutions as GNSS backup for aviation, including drones, using 5G, IoT and AI-enhanced signal processing, plus e-conspicuity requirements for collision avoidance in U-space airspace, reaching TRL 6-7. Open to consortia from EU Member States and Associated Countries; entities controlled from China are excluded. Budget EUR 5 million for an expected single project, paid as a lump sum. Forthcoming single-stage call opening 3 June 2027, deadline 7 October 2027.",
+  "pre_submission_deadline": null,
+  "full_proposal_deadline": "2027-10-07",
+  "earliest_project_start_date": null,
+  "project_end_date": null,
+  "minimum_project_size": null,
+  "maximum_project_size": 7142857,
+  "date_last_checked": "2026-12-01",
+  "status_rationale": "The topic funds alternative PNT methods as fallback for GNSS loss and e-conspicuity solutions, aimed at navigation for aviation including unmanned aircraft in U-space airspace (topic page, Expected Outcome and Scope). It does not touch TenneT's field: the scope is restricted to aviation navigation and collision avoidance, not to timing services for power systems, and no project file, including the Digital Twin Programme or TenneTwin, is close to it.",
+  "call_type": "Not relevant",
+  "category_codes": [],
+  "taxonomy_values": {
+    "topic": [],
+    "role": [],
+    "activity": [],
+    "outcome": []
+  }
+}

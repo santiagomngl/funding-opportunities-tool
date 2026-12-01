@@ -1,0 +1,28 @@
+{
+  "id": "20261201-171956-01",
+  "source": "EU Funding & Tenders Portal calls for proposals",
+  "display_title": "HORIZON-CL5-2027-03-D5-16 Autonomous vessels in short sea shipping and inland waterways – Horizon Europe",
+  "organization_or_parent_framework": "European Commission",
+  "programme": "Horizon Europe",
+  "call_title": "MOBILITY (HORIZON-CL5-2027-03)",
+  "call_module_title": "HORIZON-CL5-2027-03-D5-16 Autonomous vessels in short sea shipping and inland waterways",
+  "call_year": 2027,
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16",
+  "executive_summary": "Horizon Europe Cluster 5 Innovation Action funding demonstrations of remotely controlled and fully autonomous vessels in short sea shipping and inland waterways, covering the whole voyage including port calls, mooring, locks and potential offshore charging, plus cyber risk management, standardisation and regulatory recommendations, reaching TRL 7. Open to consortia from EU Member States and Associated Countries under the standard Horizon Europe rules. Budget EUR 15 million for an expected 2 projects of about EUR 7.5 million EU contribution each, paid as a lump sum. Single-stage call opening 15 December 2026, deadline 14 April 2027.",
+  "pre_submission_deadline": null,
+  "full_proposal_deadline": "2027-04-14",
+  "earliest_project_start_date": null,
+  "project_end_date": null,
+  "minimum_project_size": null,
+  "maximum_project_size": 10714286,
+  "date_last_checked": "2026-12-01",
+  "status_rationale": "The topic funds demonstrations of remotely controlled and autonomous short sea and inland vessels, with predictive maintenance, cyber risk management and regulatory recommendations for maritime autonomous ships (topic page, Expected Outcome and Scope). It does not touch TenneT's field: its subject is ship navigation autonomy in waterborne transport, and its only energy element, potential offshore charging solutions, is listed as one aspect of the voyage to demonstrate rather than a grid or transmission subject; no project file such as Hollandse Kust (west Beta) or LionLink addresses vessel autonomy.",
+  "call_type": "Not relevant",
+  "category_codes": [],
+  "taxonomy_values": {
+    "topic": [],
+    "role": [],
+    "activity": [],
+    "outcome": []
+  }
+}
