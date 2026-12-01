@@ -1,0 +1,28 @@
+{
+  "id": "20261201-161956-05",
+  "source": "EU Funding & Tenders Portal calls for proposals",
+  "display_title": "HORIZON-CL5-2027-03-D5-08 Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation – Horizon Europe",
+  "organization_or_parent_framework": "European Commission",
+  "programme": "Horizon Europe",
+  "call_title": "MOBILITY (HORIZON-CL5-2027-03)",
+  "call_module_title": "HORIZON-CL5-2027-03-D5-08 Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation",
+  "call_year": 2027,
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-08",
+  "executive_summary": "Horizon Europe Research and Innovation Action that funds additive design and manufacturing of metal, high-performance polymer and composite aircraft and engine components, circular component design, joining, maintenance and repair technologies to extend aircraft lifetime, and better recovery of high-quality recycled materials, on real industrial use cases. Open to consortia under the standard Horizon Europe eligibility rules; funded as a lump sum. Indicative topic budget EUR 5 million for two projects of around EUR 2.5 million each. Forthcoming: opens 15 December 2026; single-stage deadline 14 April 2027.",
+  "pre_submission_deadline": null,
+  "full_proposal_deadline": "2027-04-14",
+  "earliest_project_start_date": null,
+  "project_end_date": null,
+  "minimum_project_size": null,
+  "maximum_project_size": null,
+  "date_last_checked": "2026-12-01",
+  "status_rationale": "The Funding & Tenders Portal topic page of HORIZON-CL5-2027-03-D5-08 (Expected Outcome and Scope) funds additive manufacturing and circular design of aircraft and engine components for climate-neutral aviation. It does not touch TenneT's field: no project file is close, since the work, including its condition monitoring and repair methods, is restricted to aircraft structures and engines, not grid assets. Both project dates are null because the topic states no start, end or duration.",
+  "call_type": "Not relevant",
+  "category_codes": [],
+  "taxonomy_values": {
+    "topic": [],
+    "role": [],
+    "activity": [],
+    "outcome": []
+  }
+}
