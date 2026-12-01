@@ -1,0 +1,28 @@
+{
+  "id": "20261201-212045-02",
+  "source": "EU Funding & Tenders Portal calls for proposals",
+  "display_title": "HORIZON-CL5-2027-06-D6-11 Enhancing Resilience and Accuracy in Positioning, Navigation, and Timing (PNT) Systems and e-conspicuity solutions – Horizon Europe",
+  "organization_or_parent_framework": "European Commission",
+  "programme": "Horizon Europe",
+  "call_title": "MOBILITY (HORIZON-CL5-2027-06)",
+  "call_module_title": "HORIZON-CL5-2027-06-D6-11 Enhancing Resilience and Accuracy in Positioning, Navigation, and Timing (PNT) Systems and e-conspicuity solutions",
+  "call_year": 2027,
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-11",
+  "executive_summary": "Horizon Europe Innovation Action that funds alternative and resilient positioning, navigation and timing (PNT) solutions as GNSS back-up, integrating 5G/6G and IoT, for aviation including unmanned aircraft in low-altitude U-space airspace, plus e-conspicuity via mobile telephony for collision avoidance; target TRL 6-7. Open to consortia under the standard Horizon Europe eligibility rules, excluding entities controlled from China; funded as a lump sum. Indicative topic budget EUR 5 million for one project. Forthcoming: opens 3 June 2027; single-stage deadline 7 October 2027.",
+  "pre_submission_deadline": null,
+  "full_proposal_deadline": "2027-10-07",
+  "earliest_project_start_date": null,
+  "project_end_date": null,
+  "minimum_project_size": null,
+  "maximum_project_size": null,
+  "date_last_checked": "2026-12-01",
+  "status_rationale": "The Funding & Tenders Portal topic page of HORIZON-CL5-2027-06-D6-11 (Expected Outcome and Scope) funds resilient PNT and e-conspicuity solutions for aviation, including drones in low-altitude airspace. It does not touch TenneT's field: no project file is close, since the scope is restricted to air navigation and collision avoidance for aircraft, not to timing or positioning for energy infrastructure. Both project dates are null because the topic states no start, end or duration.",
+  "call_type": "Not relevant",
+  "category_codes": [],
+  "taxonomy_values": {
+    "topic": [],
+    "role": [],
+    "activity": [],
+    "outcome": []
+  }
+}
