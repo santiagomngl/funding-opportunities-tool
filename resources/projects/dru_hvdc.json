@@ -1,0 +1,22 @@
+{
+  "project_name": "DRU-HVDC",
+  "project_description": "A research project on using diode rectifier units (DRU) instead of offshore converters to connect offshore wind farms, based on a model of TenneT's 2GW ±525 kV bipolar HVDC system. Diode rectifiers are simpler and cheaper but cannot control offshore voltage and frequency, so the project studies grid-forming control of the wind turbines to keep the connection stable.",
+  "priority": "none",
+  "priority_until": null,
+  "topic": [
+    "T4",
+    "T7",
+    "T5"
+  ],
+  "role": [
+    "R9",
+    "R10"
+  ],
+  "activity": [
+    "A2"
+  ],
+  "outcome": [
+    "O6",
+    "O8"
+  ]
+}
