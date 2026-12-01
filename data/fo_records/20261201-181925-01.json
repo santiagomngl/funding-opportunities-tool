@@ -1,0 +1,28 @@
+{
+  "id": "20261201-181925-01",
+  "source": "EU Funding & Tenders Portal calls for proposals",
+  "display_title": "HORIZON-CL5-2027-03-D5-16 Autonomous vessels in short sea shipping and inland waterways – Horizon Europe",
+  "organization_or_parent_framework": "European Commission",
+  "programme": "Horizon Europe",
+  "call_title": "MOBILITY (HORIZON-CL5-2027-03)",
+  "call_module_title": "HORIZON-CL5-2027-03-D5-16 Autonomous vessels in short sea shipping and inland waterways",
+  "call_year": 2027,
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16",
+  "executive_summary": "Horizon Europe Innovation Action that funds demonstrations of remotely controlled vessels without crew (at least one short-sea shipping vessel) and fully autonomous operation of at least one inland waterway vessel, covering the whole voyage including port calls, mooring, locks and potential offshore charging, plus cyber risk management, standardisation, safety and regulatory recommendations; target TRL 7. Open to consortia under the standard Horizon Europe eligibility rules; funded as a lump sum. Indicative topic budget EUR 15 million for two projects of around EUR 7.5 million each. Forthcoming: opens 15 December 2026; single-stage deadline 14 April 2027.",
+  "pre_submission_deadline": null,
+  "full_proposal_deadline": "2027-04-14",
+  "earliest_project_start_date": null,
+  "project_end_date": null,
+  "minimum_project_size": null,
+  "maximum_project_size": null,
+  "date_last_checked": "2026-12-01",
+  "status_rationale": "The Funding & Tenders Portal topic page of HORIZON-CL5-2027-03-D5-16 (Expected Outcome and Scope) funds the demonstration of remotely controlled and fully autonomous ships in short-sea shipping and inland waterways. It does not touch TenneT's field: no project file is close, since the work concerns vessel navigation, remote operation centres and maritime regulation, and the passing mention of offshore charging concerns the vessels' own voyage, not grid assets or grid connection. Both project dates are null because the topic states no start, end or duration.",
+  "call_type": "Not relevant",
+  "category_codes": [],
+  "taxonomy_values": {
+    "topic": [],
+    "role": [],
+    "activity": [],
+    "outcome": []
+  }
+}
