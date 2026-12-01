@@ -1,0 +1,28 @@
+{
+  "id": "20261201-181925-04",
+  "source": "EU Funding & Tenders Portal calls for proposals",
+  "display_title": "HORIZON-CL5-2027-06-D6-04 Holistic solutions for CCAM integration in critical scenarios (CCAM Partnership) – Horizon Europe",
+  "organization_or_parent_framework": "European Commission",
+  "programme": "Horizon Europe",
+  "call_title": "MOBILITY (HORIZON-CL5-2027-06)",
+  "call_module_title": "HORIZON-CL5-2027-06-D6-04 Holistic solutions for CCAM integration in critical scenarios (CCAM Partnership)",
+  "call_year": 2027,
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-04",
+  "executive_summary": "Horizon Europe Research and Innovation Action under the CCAM (Connected, Cooperative and Automated Mobility) Partnership that funds solutions for automated road vehicles in critical and rare situations, such as extreme weather, incidents, cyberattacks and loss of the operational design domain: a collection of critical scenarios, real-time situation interpretation services, a local deconflicting CCAM architecture and harmonised interfaces with road authorities and emergency services; target TRL 5-6. Open to consortia under the standard Horizon Europe eligibility rules; funded as a lump sum. Indicative topic budget EUR 5.5 million for one project. Forthcoming: opens 3 June 2027; single-stage deadline 7 October 2027.",
+  "pre_submission_deadline": null,
+  "full_proposal_deadline": "2027-10-07",
+  "earliest_project_start_date": null,
+  "project_end_date": null,
+  "minimum_project_size": null,
+  "maximum_project_size": null,
+  "date_last_checked": "2026-12-01",
+  "status_rationale": "The Funding & Tenders Portal topic page of HORIZON-CL5-2027-06-D6-04 (Expected Outcome and Scope) funds solutions that let connected and automated road vehicles handle critical and emergency scenarios together with road operators and emergency services. It does not touch TenneT's field: no project file is close, since the resilience it addresses is that of road traffic and automated driving, not of energy infrastructure. Both project dates are null because the topic states no start, end or duration.",
+  "call_type": "Not relevant",
+  "category_codes": [],
+  "taxonomy_values": {
+    "topic": [],
+    "role": [],
+    "activity": [],
+    "outcome": []
+  }
+}
